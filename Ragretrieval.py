@@ -4,7 +4,6 @@ from langchain_mongodb import MongoDBAtlasVectorSearch
 
 client=MongoClient("mongodb+srv://np91064509_db_user:newadmin@admin.7xymlba.mongodb.net/",tlsAllowInvalidCertificates=True)
 
-api_key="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"
 
 db=client["LDRPRag"]
 collection=db["textDoc"]
